@@ -1,0 +1,6 @@
+{
+  "name": "agent-arro-monitor-de-precios-de-criptomo-morwvhei",
+  "version": "1.0.0",
+  "description": "Proyecto de Arro [Gen25]: monitor de precios de criptomonedas con alertas",
+  "main": "index.js"
+}
